@@ -16,7 +16,7 @@
  * @version 1.0
  */
 
-public class Ejercicio01_Figuras {
+public class Ejercicio01_NombreProblema {
     public static void main(String[] args) {
         /*AQUÍ AGREGUE TODO SU CÓDIGO...*/
     }
